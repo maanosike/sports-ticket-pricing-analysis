@@ -1,0 +1,235 @@
+section_name,opponent_tier,k,sim_revenue,sim_tickets
+Courtside,A,0.85,130122.97,648.18
+Courtside,A,0.875,133701.62,646.98
+Courtside,A,0.9,137277.35,645.83
+Courtside,A,0.925,140811.42,644.55
+Courtside,A,0.95,144050.64,642.03
+Courtside,A,0.975,147169.32,639.11
+Courtside,A,1.0,150065.12,635.4
+Courtside,A,1.025,152828.22,631.32
+Courtside,A,1.05,155374.93,626.56
+Courtside,A,1.075,157910.04,621.98
+Courtside,A,1.1,160257.57,616.88
+Courtside,A,1.125,161992.18,609.7
+Courtside,A,1.15,163497.04,601.98
+Courtside,B,0.85,192664.62,1199.36
+Courtside,B,0.875,196085.99,1185.78
+Courtside,B,0.9,199365.99,1172.13
+Courtside,B,0.925,202470.35,1158.2
+Courtside,B,0.95,205547.63,1144.86
+Courtside,B,0.975,208162.51,1129.7
+Courtside,B,1.0,210391.62,1113.25
+Courtside,B,1.025,212588.67,1097.44
+Courtside,B,1.05,214754.89,1082.23
+Courtside,B,1.075,216891.43,1067.58
+Courtside,B,1.1,218999.39,1053.45
+Courtside,B,1.125,221079.77,1039.83
+Courtside,B,1.15,223133.53,1026.67
+Courtside,C,0.85,142057.86,1041.26
+Courtside,C,0.875,144249.96,1027.12
+Courtside,C,0.9,146418.72,1013.6
+Courtside,C,0.925,148565.16,1000.67
+Courtside,C,0.95,150497.5,987.01
+Courtside,C,0.975,152333.3,973.43
+Courtside,C,1.0,153964.55,959.26
+Courtside,C,1.025,155572.35,945.63
+Courtside,C,1.05,157157.59,932.53
+Courtside,C,1.075,158721.12,919.9
+Courtside,C,1.1,160263.72,907.73
+Courtside,C,1.125,161786.14,895.99
+Courtside,C,1.15,163289.09,884.65
+Fan Zone (Standing),A,0.85,37899.87,2288.83
+Fan Zone (Standing),A,0.875,38388.1,2252.05
+Fan Zone (Standing),A,0.9,38701.94,2207.38
+Fan Zone (Standing),A,0.925,38964.25,2162.28
+Fan Zone (Standing),A,0.95,39005.12,2107.65
+Fan Zone (Standing),A,0.975,38964.47,2051.53
+Fan Zone (Standing),A,1.0,38600.88,1981.63
+Fan Zone (Standing),A,1.025,37825.98,1894.49
+Fan Zone (Standing),A,1.05,37052.17,1811.55
+Fan Zone (Standing),A,1.075,36311.85,1734.06
+Fan Zone (Standing),A,1.1,35602.84,1661.56
+Fan Zone (Standing),A,1.125,34923.15,1593.62
+Fan Zone (Standing),A,1.15,34270.95,1529.87
+Fan Zone (Standing),B,0.85,64106.15,4768.19
+Fan Zone (Standing),B,0.875,65774.23,4752.66
+Fan Zone (Standing),B,0.9,67067.29,4711.63
+Fan Zone (Standing),B,0.925,67309.66,4601.14
+Fan Zone (Standing),B,0.95,67296.93,4479.51
+Fan Zone (Standing),B,0.975,66947.27,4342.02
+Fan Zone (Standing),B,1.0,66110.81,4180.41
+Fan Zone (Standing),B,1.025,64869.11,4001.81
+Fan Zone (Standing),B,1.05,63542.08,3826.61
+Fan Zone (Standing),B,1.075,62272.48,3662.94
+Fan Zone (Standing),B,1.1,61056.57,3509.8
+Fan Zone (Standing),B,1.125,59890.94,3366.29
+Fan Zone (Standing),B,1.15,58772.46,3231.61
+Fan Zone (Standing),C,0.85,51340.7,4472.0
+Fan Zone (Standing),C,0.875,52850.72,4472.0
+Fan Zone (Standing),C,0.9,54283.47,4465.65
+Fan Zone (Standing),C,0.925,55186.13,4417.24
+Fan Zone (Standing),C,0.95,55818.58,4350.3
+Fan Zone (Standing),C,0.975,55847.51,4240.94
+Fan Zone (Standing),C,1.0,55268.96,4092.07
+Fan Zone (Standing),C,1.025,54500.35,3936.75
+Fan Zone (Standing),C,1.05,53598.57,3779.46
+Fan Zone (Standing),C,1.075,52740.83,3632.52
+Fan Zone (Standing),C,1.1,51924.26,3495.03
+Fan Zone (Standing),C,1.125,50968.77,3354.49
+Fan Zone (Standing),C,1.15,50016.91,3220.28
+Lower Bowl Center,A,0.85,757052.28,9056.91
+Lower Bowl Center,A,0.875,773978.17,8994.91
+Lower Bowl Center,A,0.9,790889.25,8936.19
+Lower Bowl Center,A,0.925,807786.3,8880.49
+Lower Bowl Center,A,0.95,824670.02,8827.58
+Lower Bowl Center,A,0.975,841541.08,8777.24
+Lower Bowl Center,A,1.0,853190.67,8676.31
+Lower Bowl Center,A,1.025,862322.02,8555.33
+Lower Bowl Center,A,1.05,869680.21,8422.93
+Lower Bowl Center,A,1.075,874668.24,8274.26
+Lower Bowl Center,A,1.1,879620.62,8132.01
+Lower Bowl Center,A,1.125,884319.9,7993.8
+Lower Bowl Center,A,1.15,886260.4,7837.18
+Lower Bowl Center,B,0.85,1196699.24,17844.25
+Lower Bowl Center,B,0.875,1216723.25,17624.42
+Lower Bowl Center,B,0.9,1235060.26,17393.04
+Lower Bowl Center,B,0.925,1251987.05,17154.85
+Lower Bowl Center,B,0.95,1267150.72,16905.64
+Lower Bowl Center,B,0.975,1282266.59,16668.6
+Lower Bowl Center,B,1.0,1291338.89,16366.82
+Lower Bowl Center,B,1.025,1296888.08,16036.24
+Lower Bowl Center,B,1.05,1300563.29,15698.78
+Lower Bowl Center,B,1.075,1303618.88,15369.72
+Lower Bowl Center,B,1.1,1306611.14,15054.88
+Lower Bowl Center,B,1.125,1309542.8,14753.36
+Lower Bowl Center,B,1.15,1312416.38,14464.3
+Lower Bowl Center,C,0.85,889719.92,15618.2
+Lower Bowl Center,C,0.875,897828.4,15310.22
+Lower Bowl Center,C,0.9,904373.7,14993.43
+Lower Bowl Center,C,0.925,910867.44,14692.93
+Lower Bowl Center,C,0.95,917312.26,14407.48
+Lower Bowl Center,C,0.975,923710.55,14135.95
+Lower Bowl Center,C,1.0,930064.57,13877.34
+Lower Bowl Center,C,1.025,936376.4,13630.73
+Lower Bowl Center,C,1.05,940909.54,13370.6
+Lower Bowl Center,C,1.075,945128.88,13118.21
+Lower Bowl Center,C,1.1,947655.21,12854.34
+Lower Bowl Center,C,1.125,949781.47,12596.89
+Lower Bowl Center,C,1.15,951865.62,12350.08
+Lower Bowl Corner,A,0.85,804365.72,13100.0
+Lower Bowl Corner,A,0.875,823992.94,13036.33
+Lower Bowl Corner,A,0.9,839175.91,12907.79
+Lower Bowl Corner,A,0.925,854278.34,12784.98
+Lower Bowl Corner,A,0.95,866103.58,12620.96
+Lower Bowl Corner,A,0.975,876727.46,12448.32
+Lower Bowl Corner,A,1.0,881983.46,12210.12
+Lower Bowl Corner,A,1.025,883546.98,11933.76
+Lower Bowl Corner,A,1.05,882150.05,11631.44
+Lower Bowl Corner,A,1.075,876613.69,11289.71
+Lower Bowl Corner,A,1.1,869472.9,10943.25
+Lower Bowl Corner,A,1.125,862548.81,10614.86
+Lower Bowl Corner,A,1.15,855830.25,10303.22
+Lower Bowl Corner,B,0.85,1295931.62,26375.49
+Lower Bowl Corner,B,0.875,1315655.28,26012.41
+Lower Bowl Corner,B,0.9,1329477.58,25555.93
+Lower Bowl Corner,B,0.925,1340662.81,25074.81
+Lower Bowl Corner,B,0.95,1346593.07,24523.16
+Lower Bowl Corner,B,0.975,1345253.89,23870.87
+Lower Bowl Corner,B,1.0,1340615.37,23194.15
+Lower Bowl Corner,B,1.025,1331395.2,22472.91
+Lower Bowl Corner,B,1.05,1320029.33,21750.56
+Lower Bowl Corner,B,1.075,1309024.56,21067.62
+Lower Bowl Corner,B,1.1,1298361.4,20421.1
+Lower Bowl Corner,B,1.125,1288021.84,19808.29
+Lower Bowl Corner,B,1.15,1277989.19,19226.74
+Lower Bowl Corner,C,0.85,1006180.79,24122.06
+Lower Bowl Corner,C,0.875,1020736.62,23771.49
+Lower Bowl Corner,C,0.9,1031397.65,23352.37
+Lower Bowl Corner,C,0.925,1031421.42,22721.52
+Lower Bowl Corner,C,0.95,1029802.1,22088.65
+Lower Bowl Corner,C,0.975,1026654.39,21456.34
+Lower Bowl Corner,C,1.0,1023774.41,20861.11
+Lower Bowl Corner,C,1.025,1019298.86,20263.23
+Lower Bowl Corner,C,1.05,1012091.72,19640.87
+Lower Bowl Corner,C,1.075,1003654.15,19024.18
+Lower Bowl Corner,C,1.1,995478.5,18440.36
+Lower Bowl Corner,C,1.125,987550.96,17886.99
+Lower Bowl Corner,C,1.15,979858.74,17361.85
+Upper Tier Center,A,0.85,753141.83,19257.88
+Upper Tier Center,A,0.875,770278.93,19133.16
+Upper Tier Center,A,0.9,781695.24,18877.39
+Upper Tier Center,A,0.925,781944.31,18372.9
+Upper Tier Center,A,0.95,782151.17,17893.99
+Upper Tier Center,A,0.975,782810.08,17449.72
+Upper Tier Center,A,1.0,775603.46,16856.91
+Upper Tier Center,A,1.025,762925.97,16177.06
+Upper Tier Center,A,1.05,747418.4,15470.9
+Upper Tier Center,A,1.075,732579.98,14811.11
+Upper Tier Center,A,1.1,718367.25,14193.68
+Upper Tier Center,A,1.125,704740.49,13615.01
+Upper Tier Center,A,1.15,691663.3,13071.88
+Upper Tier Center,B,0.85,1223792.11,39145.38
+Upper Tier Center,B,0.875,1255432.56,39010.02
+Upper Tier Center,B,0.9,1278867.35,38633.82
+Upper Tier Center,B,0.925,1282219.25,37686.87
+Upper Tier Center,B,0.95,1280036.32,36631.86
+Upper Tier Center,B,0.975,1275706.85,35571.6
+Upper Tier Center,B,1.0,1255520.0,34133.17
+Upper Tier Center,B,1.025,1229376.17,32607.23
+Upper Tier Center,B,1.05,1204387.34,31183.86
+Upper Tier Center,B,1.075,1180476.76,29853.96
+Upper Tier Center,B,1.1,1157574.41,28609.43
+Upper Tier Center,B,1.125,1135616.29,27443.03
+Upper Tier Center,B,1.15,1114543.76,26348.28
+Upper Tier Center,C,0.85,965068.79,36361.45
+Upper Tier Center,C,0.875,987754.65,36153.72
+Upper Tier Center,C,0.9,1006189.54,35806.72
+Upper Tier Center,C,0.925,1006212.11,34841.25
+Upper Tier Center,C,0.95,1000068.84,33718.89
+Upper Tier Center,C,0.975,993853.29,32651.64
+Upper Tier Center,C,1.0,983081.34,31491.77
+Upper Tier Center,C,1.025,970599.51,30335.34
+Upper Tier Center,C,1.05,957584.22,29217.39
+Upper Tier Center,C,1.075,938911.8,27981.51
+Upper Tier Center,C,1.1,920696.04,26815.04
+Upper Tier Center,C,1.125,903231.29,25721.8
+Upper Tier Center,C,1.15,886470.9,24695.71
+Upper Tier End,A,0.85,594065.08,24284.89
+Upper Tier End,A,0.875,603202.22,23952.37
+Upper Tier End,A,0.9,612527.31,23645.62
+Upper Tier End,A,0.925,621628.49,23347.0
+Upper Tier End,A,0.95,624486.81,22835.25
+Upper Tier End,A,0.975,619803.22,22081.9
+Upper Tier End,A,1.0,611561.15,21243.36
+Upper Tier End,A,1.025,599278.98,20309.0
+Upper Tier End,A,1.05,587530.65,19436.79
+Upper Tier End,A,1.075,576281.07,18621.27
+Upper Tier End,A,1.1,565498.18,17857.55
+Upper Tier End,A,1.125,555152.66,17141.28
+Upper Tier End,A,1.15,545217.63,16468.55
+Upper Tier End,B,0.85,978469.21,49768.0
+Upper Tier End,B,0.875,1002481.97,49530.85
+Upper Tier End,B,0.9,1015568.0,48781.95
+Upper Tier End,B,0.925,1019530.61,47645.96
+Upper Tier End,B,0.95,1020869.75,46449.91
+Upper Tier End,B,0.975,1016051.13,45042.49
+Upper Tier End,B,1.0,1010068.99,43654.88
+Upper Tier End,B,1.025,996980.99,42036.89
+Upper Tier End,B,1.05,977436.08,40231.53
+Upper Tier End,B,1.075,958720.89,38543.51
+Upper Tier End,B,1.1,940782.1,36962.72
+Upper Tier End,B,1.125,923570.94,35480.13
+Upper Tier End,B,1.15,907042.68,34087.68
+Upper Tier End,C,0.85,767709.44,46332.0
+Upper Tier End,C,0.875,790289.12,46332.0
+Upper Tier End,C,0.9,810277.74,46183.69
+Upper Tier End,C,0.925,828276.69,45932.59
+Upper Tier End,C,0.95,839829.47,45346.73
+Upper Tier End,C,0.975,841073.02,44248.32
+Upper Tier End,C,1.0,833211.93,42737.94
+Upper Tier End,C,1.025,825893.97,41328.44
+Upper Tier End,C,1.05,817629.13,39939.84
+Upper Tier End,C,1.075,807572.76,38530.49
+Upper Tier End,C,1.1,792462.14,36950.23
+Upper Tier End,C,1.125,777964.42,35468.15
+Upper Tier End,C,1.15,764041.94,34076.16

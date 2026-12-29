@@ -1,0 +1,31 @@
+section_name,price_test_multiplier,event_sections,avg_sell_through,revenue_per_available_seat
+Courtside,0.85,6,0.891,142.78
+Courtside,0.925,7,0.832,145.9
+Courtside,1.0,8,0.853,167.67
+Courtside,1.075,4,0.737,152.81
+Courtside,1.15,9,0.791,167.23
+Lower Bowl Center,0.85,9,0.921,58.65
+Lower Bowl Center,0.925,12,0.93,69.67
+Lower Bowl Center,1.0,6,0.833,66.81
+Lower Bowl Center,1.075,4,0.754,56.72
+Lower Bowl Center,1.15,3,0.854,88.48
+Lower Bowl Corner,0.85,8,0.968,51.72
+Lower Bowl Corner,0.925,4,0.875,43.38
+Lower Bowl Corner,1.0,6,0.858,49.48
+Lower Bowl Corner,1.075,4,0.868,57.46
+Lower Bowl Corner,1.15,12,0.726,44.93
+Upper Tier Center,0.85,6,1.0,28.0
+Upper Tier Center,0.925,13,0.919,31.21
+Upper Tier Center,1.0,6,0.943,34.12
+Upper Tier Center,1.075,5,0.76,30.7
+Upper Tier Center,1.15,4,0.661,30.65
+Upper Tier End,0.85,7,0.995,19.54
+Upper Tier End,0.925,11,0.945,20.84
+Upper Tier End,1.0,4,0.93,20.37
+Upper Tier End,1.075,4,0.849,20.57
+Upper Tier End,1.15,8,0.694,17.24
+Fan Zone (Standing),0.85,9,0.97,13.0
+Fan Zone (Standing),0.925,6,0.971,13.69
+Fan Zone (Standing),1.0,10,0.829,13.19
+Fan Zone (Standing),1.075,4,0.754,11.83
+Fan Zone (Standing),1.15,5,0.749,13.61

@@ -1,0 +1,35 @@
+opponent_id,opponent_name,competition,tier,is_rival
+1,Madrid,EuroLeague,A,False
+2,Barcelona,EuroLeague,A,False
+3,Istanbul (Fener),EuroLeague,A,False
+4,Athens,EuroLeague,A,False
+5,Piraeus,EuroLeague,A,False
+6,Belgrade (Red),EuroLeague,B,False
+7,Belgrade (Partizan),EuroLeague,B,False
+8,Tel Aviv,EuroLeague,B,False
+9,Kaunas,EuroLeague,B,False
+10,Milan,EuroLeague,B,False
+11,Munich,EuroLeague,A,True
+12,Monaco,EuroLeague,B,False
+13,Istanbul (Efes),EuroLeague,B,False
+14,Vitoria,EuroLeague,C,False
+15,Paris,EuroLeague,C,False
+16,Valencia,EuroLeague,C,False
+17,Bologna,EuroLeague,C,False
+18,Munich,BBL,A,True
+19,Bonn,BBL,B,False
+20,Ulm,BBL,B,False
+21,Bamberg,BBL,B,False
+22,Oldenburg,BBL,B,False
+23,Ludwigsburg,BBL,B,False
+24,Wuerzburg,BBL,C,False
+25,Chemnitz,BBL,B,False
+26,Rostock,BBL,C,False
+27,Hamburg,BBL,B,False
+28,Braunschweig,BBL,C,False
+29,Heidelberg,BBL,C,False
+30,Frankfurt,BBL,C,False
+31,Goettingen,BBL,C,False
+32,Vechta,BBL,C,False
+33,Weissenfels,BBL,C,False
+34,Bayreuth,BBL,C,False

@@ -1,0 +1,7 @@
+section_name,elasticity_tobit,std_error,elasticity_naive_ols,ci_low,ci_high
+Courtside,-0.579,0.116,-0.116,-0.807,-0.351
+Lower Bowl Center,-0.9,0.057,-0.71,-1.012,-0.789
+Lower Bowl Corner,-1.356,0.148,-1.23,-1.645,-1.066
+Upper Tier Center,-1.852,0.109,-1.46,-2.066,-1.639
+Upper Tier End,-1.822,0.112,-1.503,-2.041,-1.602
+Fan Zone (Standing),-1.858,0.17,-1.449,-2.192,-1.524

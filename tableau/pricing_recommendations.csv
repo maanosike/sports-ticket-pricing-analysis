@@ -1,0 +1,19 @@
+section_name,opponent_tier,current_price,recommended_price,recommended_change,ticket_change,revenue_uplift_eur,k
+Courtside,A,236.181,271.5,0.15,-33.414,13431.925,1.15
+Courtside,B,188.99,217.5,0.15,-86.579,12741.917,1.15
+Courtside,C,160.503,184.5,0.15,-74.603,9324.533,1.15
+Lower Bowl Center,A,98.342,113.0,0.15,-839.133,33069.727,1.15
+Lower Bowl Center,B,78.899,90.5,0.15,-1902.512,21077.494,1.15
+Lower Bowl Center,C,67.02,77.0,0.15,-1527.252,21801.043,1.15
+Lower Bowl Corner,A,72.24,74.0,0.025,-276.365,1563.522,1.025
+Lower Bowl Corner,B,57.807,55.0,-0.05,1329.007,5977.702,0.95
+Lower Bowl Corner,C,49.072,45.5,-0.075,1860.414,7647.009,0.925
+Upper Tier Center,A,46.008,45.0,-0.025,592.808,7206.612,0.975
+Upper Tier Center,B,36.78,34.0,-0.075,3553.706,26699.247,0.925
+Upper Tier Center,C,31.225,29.0,-0.075,3349.483,23130.769,0.925
+Upper Tier End,A,28.776,27.5,-0.05,1591.888,12925.667,0.95
+Upper Tier End,B,23.13,22.0,-0.05,2795.032,10800.763,0.95
+Upper Tier End,C,19.494,19.0,-0.025,1510.381,7861.084,0.975
+Fan Zone (Standing),A,19.478,18.5,-0.05,126.026,404.24,0.95
+Fan Zone (Standing),B,15.819,14.5,-0.075,420.73,1198.85,0.925
+Fan Zone (Standing),C,13.506,13.0,-0.025,148.867,578.551,0.975

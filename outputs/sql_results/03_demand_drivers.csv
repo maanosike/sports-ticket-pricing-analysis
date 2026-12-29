@@ -1,0 +1,10 @@
+opponent_tier,day_group,games,avg_sell_through,sold_out_rate,avg_resale_premium
+A,Fri/Sat,4,0.912,0.375,-0.021
+A,Mon-Thu,2,0.755,0.0,-0.209
+A,Sunday,1,0.816,0.0,-0.2
+B,Fri/Sat,5,0.851,0.033,-0.172
+B,Mon-Thu,6,0.746,0.0,-0.189
+B,Sunday,3,0.82,0.0,-0.163
+C,Fri/Sat,6,0.861,0.056,-0.149
+C,Mon-Thu,2,0.695,0.0,-0.195
+C,Sunday,5,0.74,0.0,-0.195

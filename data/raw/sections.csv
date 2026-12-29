@@ -1,0 +1,7 @@
+section_id,section_name,level,capacity,base_price,season_ticket_share
+1,Courtside,Premium,200,180.0,0.5
+2,Lower Bowl Center,Lower,2500,75.0,0.45
+3,Lower Bowl Corner,Lower,3000,55.0,0.35
+4,Upper Tier Center,Upper,3800,35.0,0.25
+5,Upper Tier End,Upper,4500,22.0,0.2
+6,Fan Zone (Standing),Standing,500,15.0,0.3

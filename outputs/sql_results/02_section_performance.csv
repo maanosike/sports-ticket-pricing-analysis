@@ -1,0 +1,13 @@
+season,section_name,avg_list_price,avg_single_sell_through,unsold_seats,single_revenue_eur,pct_of_season_single_revenue
+2024-25,Courtside,178.94,0.789,716,487233.0,4.3
+2024-25,Lower Bowl Center,74.71,0.801,9297,2835081.0,24.9
+2024-25,Lower Bowl Corner,54.82,0.813,12430,2973830.0,26.1
+2024-25,Upper Tier Center,34.94,0.809,18540,2745923.0,24.1
+2024-25,Upper Tier End,21.79,0.825,21378,2192171.0,19.3
+2024-25,Fan Zone (Standing),15.06,0.801,2370,142480.0,1.3
+2025-26,Courtside,188.9,0.825,571,512221.0,4.2
+2025-26,Lower Bowl Center,75.04,0.883,5290,3001845.0,24.7
+2025-26,Lower Bowl Corner,58.15,0.84,10357,3154276.0,25.9
+2025-26,Upper Tier Center,35.75,0.884,11125,2965462.0,24.4
+2025-26,Upper Tier End,22.57,0.883,14155,2379769.0,19.6
+2025-26,Fan Zone (Standing),15.34,0.871,1511,153582.0,1.3
