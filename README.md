@@ -94,4 +94,4 @@ pip install -r requirements.txt
 **Tools:** SQL (SQLite) · Python (Pandas, NumPy, SciPy, Matplotlib) · Jupyter · Tableau Public
 
 ---
-*Author: Marvellous Anosike · BSc Digital Business & Data Science · https://www.linkedin.com/in/marvellous-anosike · [Tableau Public](https://public.tableau.com/app/profile/marvellous.anosike/vizzes)*
+*Author: Marvellous Anosike · BSc Data Science & Digital Business · https://www.linkedin.com/in/marvellous-anosike/ · [Tableau Public](https://public.tableau.com/app/profile/marvellous.anosike/vizzes)*
