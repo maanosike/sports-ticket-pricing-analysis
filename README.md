@@ -6,7 +6,7 @@ An end-to-end pricing analysis for a basketball club playing in a 14,500-seat Be
 **SQL** for data modelling and KPIs, **Pandas/Python** for analysis and a causal price-elasticity model,
 and **Tableau Public** for the stakeholder dashboard.
 
-🔗 **Live dashboard:** _[add your Tableau Public link here]_
+🔗 **Live dashboard:** [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/marvellous.anosike/viz/SportsTicketPricingAnalysisBerlinHawks2024-26/Story)
 
 ---
 
@@ -94,4 +94,4 @@ pip install -r requirements.txt
 **Tools:** SQL (SQLite) · Python (Pandas, NumPy, SciPy, Matplotlib) · Jupyter · Tableau Public
 
 ---
-*Author: Marvellous Anosike · BSc Digital Business & Data Science · [LinkedIn](#) · [Tableau Public](#)*
+*Author: Marvellous Anosike · BSc Digital Business & Data Science · https://www.linkedin.com/in/marvellous-anosike · [Tableau Public](https://public.tableau.com/app/profile/marvellous.anosike/vizzes)*
